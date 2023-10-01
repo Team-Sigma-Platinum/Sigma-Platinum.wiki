@@ -8,3 +8,5 @@
 | ----------  | ------ | -------- | --- | ---- | -- | ------------------------------------
 | Chloroblast | Grass  | Special  | 150 | 90%  | 5  | 50% Max HP Recoil
 | Dire Claw   | Posion | Physical | 80  | 100% | 15 | High Crit Ratio, 20% Sleep, 20% Flinch
+| Psyshield Bash | Psychic | Physical | 70 | 90% | 10 | Raises user's defense (+1)
+| Stone Axe | Rock | Physical | 60 | 90% | 15 | Traps the target for 5-6 turns, High Crit Ratio
