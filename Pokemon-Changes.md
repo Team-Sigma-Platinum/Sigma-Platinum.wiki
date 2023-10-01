@@ -2,7 +2,7 @@
 
 | H-Growlithe | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
-| [https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png] | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
+| (https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
 ## Changelog
 
