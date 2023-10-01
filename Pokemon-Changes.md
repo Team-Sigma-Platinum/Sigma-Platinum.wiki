@@ -5,23 +5,23 @@
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
 
-| Moves | Level
+| Move | Level
 | ----- | ----
-| Leer  | Lvl 1
-| Stealth Rock | Lvl 1
-| Double Kick | Lvl 1
-| Flame Wheel | Lvl 1
-| Accelrock | Lvl 1
-| Aerial Ace | Lvl 1
-| Rock Slide | Lvl 24
-| Fire Fang | Lvl 28
-| Snarl | Lvl 32
-| Yawn | Lvl 36
-| Power Gem | Lvl 40
-| Flamethrower | Lvl 44
-| Play Rough | Lvl 48
-| Wild Charge | Lvl 52
-| Stone Edge | Lvl 56
+| Leer  | 1
+| Stealth Rock | 1
+| Double Kick | 1
+| Flame Wheel | 1
+| Accelrock | 1
+| Aerial Ace | 1
+| Rock Slide | 24
+| Fire Fang | 28
+| Snarl | 32
+| Yawn | 36
+| Power Gem | 40
+| Flamethrower | 44
+| Play Rough | 48
+| Wild Charge | 52
+| Stone Edge | 56
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
