@@ -53,3 +53,4 @@
 | Raging Fury | Fire | Physical | 120 | 100 | 10 | User is locked into this move, becomes confused after 2 - 3 turns (like outrage)
 
 ## Changelog
+
