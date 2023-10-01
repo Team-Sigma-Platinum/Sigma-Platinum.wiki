@@ -6,8 +6,8 @@
 
 | Learnset through Level |  | Learnset through TM
 |----------------------- | - | - |
-| Move | Level
-| ----- | ----
+| Move | Level | - | Move | TM |
+| ----- | ---- | - | - | - |
 | Leer  | 1
 | Stealth Rock | 1
 | Double Kick | 1
