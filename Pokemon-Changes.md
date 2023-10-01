@@ -5,10 +5,10 @@
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
 | |       | Learnset  |   |       |
-|----------|-------|---|---|-------|
+|:----------:|:-------:|:---:|:---:|:-------:|
 | **By Level** |       |   | **By TM**  | **By TM** |
 | Move     | Level |   | Move  | TM |
-|          |       |   |   |       |    |
+| Ember    | 1     |   | Roar  | TM05 |    |
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
