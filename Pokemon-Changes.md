@@ -8,7 +8,7 @@
 |----------------------- |--|--------------------| - |
 | Move | Level | TM | Move | TM |
 | ----- | ---- | - | ---- | -- |
-| Leer  | 1
+| Leer  | 1 | - | TM05 | Roar
 | Stealth Rock | 1
 | Double Kick | 1
 | Flame Wheel | 1
