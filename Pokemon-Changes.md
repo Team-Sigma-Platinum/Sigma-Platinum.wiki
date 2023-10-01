@@ -5,8 +5,8 @@
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
 | Learnset |  | 
-|----------------------- |--|
-| **By Level Up** | |
+| :-----------------------: |--|
+| **Level Up** | |
 | Move | Level |
 | Leer  | 1 | - |
 | Stealth Rock | 1
@@ -23,7 +23,7 @@
 | Play Rough | 48
 | Wild Charge | 52
 | Stone Edge | 56
-| **By TM** | |
+| **TM** | |
 | Move | TM 
 | Roar | TM05
 | Sunny Day | TM11
