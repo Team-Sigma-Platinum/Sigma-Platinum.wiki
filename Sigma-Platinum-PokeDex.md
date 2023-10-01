@@ -11,4 +11,4 @@
 | ![](https://www.serebii.net/pokedex-sm/icon/009.png)| 009 | Blastoise  | Water       |  Grand Underground <ul> <li>Fountainspring Cave</li> (Nat Dex Required)                      | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/items/gem/water.png) 5%
 | ![](https://www.serebii.net/pokedex-sm/icon/010.png)| 010 | Caterpie   | Bug         | Grand Underground <ul> <li>Grassland Cave</li><li>Sunlit Cavern</li> |
 | ![](https://www.serebii.net/pokedex-sm/icon/011.png)| 011 | Metapod    | Bug         |  |
-| ![](https://www.serebii.net/pokedex-sm/icon/012.png)| 012 | Butterfree | Bug/Flying  |  |
+| ![](https://www.serebii.net/pokedex-sm/icon/012.png)| 012 | Butterfree | Bug/Flying  |  | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/items/hold-item/silver-powder.png) 5%
