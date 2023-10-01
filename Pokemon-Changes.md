@@ -14,7 +14,28 @@
 | Double Kick  | 8 |   | Safeguard | TM20
 | Flame Wheel  | 12|   | Iron Tail | TM23
 | Accelerock   | 16|   | Earthquake| TM26
-| Aerial Ace   | 20|   |  
+| Aerial Ace   | 20|   | Dig       | TM28
+| Rock Slide   | 24|   | Flamethrower | TM35
+| Fire Fang    | 28|   | Fire Blast| TM38
+| Snarl        | 32|   | Rock Tomb | TM39
+| Yawn         | 36|   | Aerial Ace| TM40
+| Power Gem    | 40|   | Facade    | TM42
+| Flamethrower | 44|   | Rest      | TM44
+| Play Rough   | 48|   | Attract   | TM45
+| Wild Charge  | 52|   | Thief     | TM46
+| Stone Edge   | 56|   | Overheat  | TM50
+|              |   |   | Endure    | TM58
+|              |   |   | Will-O-Wisp| TM61
+|              |   |   | Rock Polish| TM69
+|              |   |   | Stone Edge| TM71
+|              |   |   | Stealth Rock| TM76
+|              |   |   | Snarl     | TM78
+|              |   |   | Rock Slide| TM80
+|              |   |   | Sleep Talk| TM82
+|              |   |   | Swagger   | TM87
+|              |   |   | Substitute| TM90
+|              |   |   | Strength  | TM96
+|              |   |   | Rock Smash| TM98
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
