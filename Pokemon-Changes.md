@@ -8,7 +8,6 @@
 |----------------------- |--|
 | Through Level Up | |
 | Move | Level |
-| ----- | ---- |
 | Leer  | 1 | - |
 | Stealth Rock | 1
 | Double Kick | 1
