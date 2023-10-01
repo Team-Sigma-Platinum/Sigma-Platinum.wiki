@@ -10,3 +10,6 @@
 | Dire Claw   | Posion | Physical | 80  | 100% | 15 | High Crit Ratio, 20% Sleep, 20% Flinch
 | Psyshield Bash | Psychic | Physical | 70 | 90% | 10 | Raises user's defense (+1)
 | Stone Axe | Rock | Physical | 60 | 90% | 15 | Traps the target for 5-6 turns, High Crit Ratio
+| Springtide Storm | Fairy | Special | 95 | 90% | 10 | Chance to lower attack, hits both opponents
+| Mystical Power | Psychic | Special | 70 | 90% | 10 | Raises the users Special Attack (+1)
+| Raging Fury | Fire | Physical | 120 | 100 | 10 | User is locked into this move, becomes confused after 2 - 3 turns (like outrage)
