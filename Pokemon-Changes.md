@@ -6,9 +6,15 @@
 
 | |       | Learnset  |   |       |
 |:----------:|:-------:|:---:|:---:|:-------:|
-| **By Level** |       |   | **By TM**  ||
-| Move     | Level |   | Move  | TM |
-| Ember    | 1     |   | Roar  | TM05 |    |
+| **By Level**     |   |       | **By TM**  ||
+| Move     | Level |   | Move  | TM 
+| Ember    | 1     |   | Roar  | TM05 
+| Leer     | 1     |   | Sunny Day | TM11
+| Stealth Rock | 4 |   | Protect   | TM17
+| Double Kick  | 8 |   | Safeguard | TM20
+| Flame Wheel  | 12|   | Iron Tail | TM23
+| Accelerock   | 16|   | Earthquake| TM26
+| Aerial Ace   | 20|   |  
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
