@@ -4,7 +4,7 @@
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
-| H-Arcanine | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
+| H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine-hisui.png) | 95 | 115 | 80 | 95 | 80 | 90 | 555 | Fire/Rock | Intimidate/Flash Fire/ Rock Head(HA) 
 ## New Moves
