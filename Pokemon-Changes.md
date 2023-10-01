@@ -6,7 +6,7 @@
 
 | Learnset |  | 
 |----------------------- |--|
-| Through Level Up | |
+| By Level Up | |
 | Move | Level |
 | Leer  | 1 | - |
 | Stealth Rock | 1
@@ -23,6 +23,10 @@
 | Play Rough | 48
 | Wild Charge | 52
 | Stone Edge | 56
+| By TM | |
+| Move | TM 
+| Roar | TM05
+| Sunny Day | TM11
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
