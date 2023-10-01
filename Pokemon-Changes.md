@@ -6,7 +6,7 @@
 
 | |       | Learnset  |   |       |    |
 |----------|-------|---|---|-------|----|
-| **By Level** |       |   |   | **By TM** |    |
+| **By Level** |       |   | **By TM**  | **By TM** |
 | Move     | Level |   |   | Move  | TM |
 |          |       |   |   |       |    |
 
