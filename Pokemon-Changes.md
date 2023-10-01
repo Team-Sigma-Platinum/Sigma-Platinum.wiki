@@ -6,7 +6,7 @@
 
 | |       | Learnset  |   |       |
 |:----------:|:-------:|:---:|:---:|:-------:|
-| **By Level** |       |   | **By TM**  | **By TM** |
+| **By Level** |       |   | **By TM**  ||
 | Move     | Level |   | Move  | TM |
 | Ember    | 1     |   | Roar  | TM05 |    |
 
