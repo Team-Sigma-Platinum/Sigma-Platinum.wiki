@@ -7,7 +7,7 @@
 | |       | Learnset  |   |       |    |
 |----------|-------|---|---|-------|----|
 | **By Level** |       |   | **By TM**  | **By TM** |
-| Move     | Level |   |   | Move  | TM |
+| Move     | Level |   | Move  | TM |
 |          |       |   |   |       |    |
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
