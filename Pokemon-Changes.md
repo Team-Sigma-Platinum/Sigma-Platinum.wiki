@@ -1,8 +1,8 @@
-##New Pokemon
+## New Pokemon
 
-##Changelog
+## Changelog
 
-##New Moves
+## New Moves
 
 | Move        | Type   | Damage   | BP  | Acc  | PP | Effect
 | Chloroblast | Grass  | Special  | 150 | 90%  | 5  | 50% Max HP Recoil
