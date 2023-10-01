@@ -1,6 +1,6 @@
 |   | Dex No. | Species | Type | Location | Held Item
 |---|---------|---------|------|----------|-----------------|
-| ![](https://www.serebii.net/pokedex-sm/icon/001.png)| 001 | Bulbasaur | Grass/Poison | <ul> <li>![](https://raw.githubusercontent.com/msikma/pokesprite/master/items/gem/poison.png) 5%  | 
+| ![](https://www.serebii.net/pokedex-sm/icon/001.png)| 001 | Bulbasaur | Grass/Poison | <ul> <li>![](https://raw.githubusercontent.com/msikma/pokesprite/master/items/gem/poison.png) 5%</li>  | 
 | ![](https://www.serebii.net/pokedex-sm/icon/002.png)| 002 | Ivysaur   | Grass/Poison |  | 
 | ![](https://www.serebii.net/pokedex-sm/icon/003.png)| 003 | Vensaur   | Grass/Poison | Grand Underground <ul> <li>Grassland Cave</li><li>Sunlit Cavern</li> | Yes
 | ![](https://www.serebii.net/pokedex-sm/icon/004.png)| 004 | Charmander | Fire        |  | 
