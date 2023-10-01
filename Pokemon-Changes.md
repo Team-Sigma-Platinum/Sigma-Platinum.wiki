@@ -4,29 +4,11 @@
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
-| Learnset |  | 
-| :-----------------------: |--|
-| **Level Up** | |
-| Move | Level |
-| Leer  | 1 | - |
-| Stealth Rock | 1
-| Double Kick | 1
-| Flame Wheel | 1
-| Accelrock | 1
-| Aerial Ace | 1
-| Rock Slide | 24
-| Fire Fang | 28
-| Snarl | 32
-| Yawn | 36
-| Power Gem | 40
-| Flamethrower | 44
-| Play Rough | 48
-| Wild Charge | 52
-| Stone Edge | 56
-| **TM** | |
-| Move | TM 
-| Roar | TM05
-| Sunny Day | TM11
+| Learnset |       |   |   |       |    |
+|----------|-------|---|---|-------|----|
+| **By Level** |       |   |   | **By TM** |    |
+| Move     | Level |   |   | Move  | TM |
+|          |       |   |   |       |    |
 
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
