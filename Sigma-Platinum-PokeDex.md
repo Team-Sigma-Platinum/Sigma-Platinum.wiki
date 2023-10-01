@@ -1,4 +1,4 @@
 |   | Dex No. |Species | Walking | Surfing | Fishing | Grand Underground | Regional Sounds | Flute  | Other/Evolution |
 |---|---------|------------|---------|---------|---------|-------------------|-----------------|--------|-----------|
-| ![](https://www.serebii.net/pokedex-sm/icon/001.png) | 001 | Bulbasaur ||||||| Breed Venasaur|
-| ![](https://www.serebii.net/pokedex-sm/icon/002.png) | 002 | Ivysaur   ||||||| Evolve Bulbasaur (Level 16)|
+| ![](https://www.serebii.net/pokedex-sm/icon/001.png =250x) | 001 | Bulbasaur ||||||| Breed Venasaur|
+| ![](https://www.serebii.net/pokedex-sm/icon/002.png =250x) | 002 | Ivysaur   ||||||| Evolve Bulbasaur (Level 16)|
