@@ -4,8 +4,7 @@
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/growlithe-hisui.png) | 60 | 75 | 45 |65 | 50 | 55 | 350 | Fire/Rock | Intimidate/Flash Fire/Rock Head (HA)
 
-| Learnset through Level | Learnset through TM
-| ---------------------- | -------------------
+| Learnset through Level
 | Move | Level
 | ----- | ----
 | Leer  | 1
