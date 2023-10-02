@@ -42,16 +42,5 @@
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine-hisui.png) | 95 | 115 | 80 | 95 | 80 | 90 | 555 | Fire/Rock | Intimidate/Flash Fire/ Rock Head(HA) 
 ## New Moves
 
-| Move        | Type   | Damage   | BP  | Acc  | PP | Effect
-| ----------  | ------ | -------- | --- | ---- | -- | ------------------------------------
-| Chloroblast | Grass  | Special  | 150 | 90%  | 5  | 50% Max HP Recoil
-| Dire Claw   | Posion | Physical | 80  | 100% | 15 | High Crit Ratio, 20% Sleep, 20% Flinch
-| Psyshield Bash | Psychic | Physical | 70 | 90% | 10 | Raises user's defense (+1)
-| Stone Axe | Rock | Physical | 60 | 90% | 15 | Traps the target for 5-6 turns, High Crit Ratio
-| Springtide Storm | Fairy | Special | 95 | 90% | 10 | Chance to lower attack, hits both opponents
-| Mystical Power | Psychic | Special | 70 | 90% | 10 | Raises the users Special Attack (+1)
-| Raging Fury | Fire | Physical | 120 | 100 | 10 | User is locked into this move, becomes confused after 2 - 3 turns (like outrage)
-| Accelerock  | Rock   | Physical | 40 | 100% | 10 | Priority Move
-
 ## Changelog
 
