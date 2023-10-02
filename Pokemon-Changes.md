@@ -40,7 +40,4 @@
 | H-Arcanine  | HP | Attack | Defense | Sp. Atk | Sp. Def | Speed | Total | Type | Ability
 | ----------- | -- | ------ | ------- | ------- | ------- | ----- | ----- | ---- | -------
 | ![](https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/arcanine-hisui.png) | 95 | 115 | 80 | 95 | 80 | 90 | 555 | Fire/Rock | Intimidate/Flash Fire/ Rock Head(HA) 
-## New Moves
-
-## Changelog
 
