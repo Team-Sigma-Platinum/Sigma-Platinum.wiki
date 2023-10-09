@@ -2,8 +2,9 @@
 
 <details> 
 <summary> Trainers <summary>
-<br>
+
 | Trainer | New Mons |
 |---------|----------|
 |  Jimmy  | Starly   |
+
 </details>
