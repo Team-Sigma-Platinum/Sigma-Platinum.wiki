@@ -18,10 +18,6 @@
 <details>
 <summary>_VOICE_PLAY -- Plays a Pokemon's cry.</summary>
 
-```unity
-_VOICE_PLAY 485 0 0
-```
-
-
+<span style='color: red;'> _VOICE_PLAY </span> <span style ='color: green;'>485 0 0</span>
 </details>
 
