@@ -18,9 +18,10 @@
 <details>
 <summary>_VOICE_PLAY -- Plays a Pokemon's cry.</summary>
 
-```
+```unity
 _VOICE_PLAY 485 0 0
 ```
+
 
 </details>
 
