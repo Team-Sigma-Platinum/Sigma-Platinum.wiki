@@ -1,7 +1,7 @@
 # Route 202
 
 <details> 
-<summary> Trainers <summary>
+<summary> Trainers </summary>
 
 | Trainer | New Mons |
 |---------|----------|
