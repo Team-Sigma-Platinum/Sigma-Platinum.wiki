@@ -19,8 +19,8 @@
 <summary>_VOICE_PLAY -- Plays a Pokemon's cry.</summary>
 
 ```
-_VOICE_PLAY 485 0 0
+$\mathcal{\color(lime}{ _VOICE_PLAY}}$
 ```
 
 </details>
-
+$${\color{red}Welcome} \space {\color{lightblue}To } \space {\color{lightgreen}Github}$$
