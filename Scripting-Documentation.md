@@ -14,22 +14,166 @@
 
 # Script Commands
 ***
+
+## Common Scripts
+<details>
+<summary>_IFVAL_JUMP -- Jumps to a script depending on the value of something.</summary>
+
+For example, this checks the player's party if they have a Regirock, and then jumps to a script if it doesn't.
+
+```unity
+_TEMOTI_POKE_CHK SCWK_ANSWER 377
+_IFVAL_JUMP SCWK_ANSWER EQ 0 ev_d20r0106_legend_unseal_ng
+```
+</details>
+
+
+## Battles
+<details>
+<summary>_SP_WILD_BTL_SET -- Initiates a Wild Battle.</summary>
+
+**No. 1** - _Dex Number_<br>
+**No. 2** - _Level_<br>
+**No. 3** - _Catch Flag (1 = Uncatchable)_<br>
+**No. 4** - _FormID_<br>
+**No. 5** - _Hidden Ability (1 = HA)_<br>
+
+```unity
+_SP_WILD_BTL_SET 492 56 0 1 0
+```
+</details>
+
+## Dialogue
+<details>
+<summary>_EASY_OBJ_MSG -- Displays a specific line of text.</summary>
+
+```unity
+_EASY_OBJ_MSG dp_scenario1%24-msg_t01r0202_game_01
+```
+</details>
+
+## Pokemon & Items
+
+<details>
+<summary>_ADD_ITEM -- Gives the player an amount of a specific item(s).</summary>
+
+**No. 1** - _Item ID_<br>
+**No. 2** - _Amount_<br>
+
+```unity
+_ADD_ITEM 233 5
+```
+</details>
+<details>
+<summary>_POKEMON_NAME_EXTRA -- Gives the player a Pokemon.</summary>
+
+**No. 1** - _???_<br>
+**No. 2** - _Dex. No_<br>
+**No. 3** - _Level??_<br>
+**No. 4** - _Item??_<br>
+
+```unity
+_PLAYER_NAME 0
+_POKEMON_NAME_EXTRA 1 133 0 0
+```
+</details>
+<details>
+<summary>_ADD_TAMAGO -- Gives the player an Egg.</summary>
+
+**No. 1** - _Dex Number_<br>
+**No. 2** - _Egg TID_<br>
+
+A variety of known Egg TIDs exist, which change the original met location ID of the Egg when hatched.
+
+**60005** - _Riley_<br>
+**60007** - _Travelling Man_<br>
+**60010** - _Day Care Couple_<br>
+
+```unity
+_ADD_TAMAGO 440 60007
+```
+</details>
+
+<details>
+<summary>_ITEM_CHK -- Checks the player's inventory for specific item(s).</summary>
+
+**No. 1** - _Item ID_<br>
+**No. 2** - _Amount_<br>
+
+```unity
+_ITM_CHK 233 5
+```
+</details>
+
+<details>
+<summary>_TEMOTI_POKE_CHK -- Checks the player's party for specific Pokemon.</summary>
+
+**No. 1** - _Dex No._<br>
+
+```unity
+_TEMOTI_POKE_CHK SCWK_ANSWER 442
+```
+</details>
+
 ## Sound
 <details>
+<summary>_BGM_NOW_MAP_PLAY -- Plays the background music associated with the current map.</summary>
+
+```unity
+_BGM_NOW_MAP_PLAY
+```
+</details>
+
+<details>
+<summary>_SE_PLAY -- Plays a sound effect.</summary>
+
+```unity
+_SE_PLAY M_FI013
+```
+</details>
+
+<details>
+
 <summary>_VOICE_PLAY -- Plays a Pokemon's cry.</summary>
-ex. Plays the cry of a Heatran.
+
+**No. 1** - _Dex Number_<br>
+**No. 2** - _NEEDS RESEARCH_<br>
+**No. 3** - _NEEDS RESEARCH_<br>
 
 ```unity
 _VOICE_PLAY 485 0 0
 ```
 </details>
+
+
 ## Other
 <details>
 <summary>_ADD_GOLD -- Gives the player money.</summary>
-ex. Gives the player ¥8000
+
+**No. 1** - _Money Given_<br>
 
 ```unity
-_VOICE_PLAY 8000
+_ADD_GOLD 8000
 ```
 </details>
+<details>
+<summary>_TIME_WAIT -- Prevents any and all game progression for an amount of frames.</summary>
 
+**No. 1** - _Frames waited_<br>
+
+```unity
+_TIME_WAIT 120
+```
+<details>
+<summary>_SAVE_RENDOU_ENABLE -- Checks for specific save data from another game.</summary>
+
+The following values themselves are hardcoded, and must be edited with exefs modding.<br>
+
+**0** - _Let's Go Pikachu or Eevee_<br>
+**1** - _Sword or Shield_<br>
+**2** - _Legends Arceus, after having completed "The Deified Pokemon" quest_<br>
+
+```unity
+_SAVE_RENDOU_ENABLE SCWK_ANSWER 2
+```
+</details>
