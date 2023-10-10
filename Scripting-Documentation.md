@@ -17,9 +17,19 @@
 ## Sound
 <details>
 <summary>_VOICE_PLAY -- Plays a Pokemon's cry.</summary>
+ex. Plays the cry of a Heatran.
 
 ```unity
 _VOICE_PLAY 485 0 0
+```
+</details>
+## Other
+<details>
+<summary>_ADD_GOLD -- Gives the player money.</summary>
+ex. Gives the player ¥8000
+
+```unity
+_VOICE_PLAY 8000
 ```
 </details>
 
