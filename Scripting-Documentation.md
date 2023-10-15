@@ -42,27 +42,26 @@ _SYS_FLAG_SHOES_GET
 
 The number presented will determine the app the player is given.
 
-**0** - _Digital Watch_
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-** - __
-
-**60005** - _Riley_<br>
-**60007** - _Travelling Man_<br>
-**60010** - _Day Care Couple_<br>
+**0** - _Digital Watch_<br>
+*1* - _Calculator_<br>
+*2* - _Memo Pad_<br>
+*3* - _Pedometer_<br>
+*4* - _Pokemon List_<br>
+*5* - __<br>
+*6* - __<br>
+*7* - __<br>
+*8* - __<br>
+*9* - __<br>
+*10* - __<br>
+*11* - __<br>
+*12* - __<br>
+*13* - __<br>
+*14* - __<br>
+*15* - __<br>
+*16* - __<br>
+*17* - __<br>
+*18* - __<br>
+*19* - _Hidden Moves_<br>
 
 ```unity
 _POKETCH_ADD 1
