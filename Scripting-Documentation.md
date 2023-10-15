@@ -27,6 +27,49 @@ _IFVAL_JUMP SCWK_ANSWER EQ 0 ev_d20r0106_legend_unseal_ng
 ```
 </details>
 
+## Constant Flags
+<details>
+<summary>_SYS_FLAG_SHOES_SET -- Permanently gives the player their Running Shoes.</summary>
+
+```unity
+_SYS_FLAG_SHOES_GET
+```
+
+</details>
+
+<details>
+<summary>_POKETCH_ADD  -- Permanently gives the player a Poketch app.</summary>
+
+The number presented will determine the app the player is given.
+
+**0** - _Digital Watch_
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+** - __
+
+**60005** - _Riley_<br>
+**60007** - _Travelling Man_<br>
+**60010** - _Day Care Couple_<br>
+
+```unity
+_POKETCH_ADD 1
+```
+
+_POKETCH_ADD 
+</details>
 
 ## Battles
 <details>
