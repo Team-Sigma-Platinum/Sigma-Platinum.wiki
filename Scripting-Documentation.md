@@ -17,6 +17,34 @@
 
 ## Common Scripts
 <details>
+<summary>These are scripts found in the "Common Scripts" file, which are referenced at various points throughout the game.</summary>
+
+To call these, use just type **_CALL** followed by the name of the script.
+
+```unity
+_CALL ev_another_out_sp ------- Removes any and all following Pokemon, and forces the player off the Bicycle.
+_CALL ev_block_doc ------- Locks the player's inputs, and prevents autosaving.
+```
+</details>
+
+## Everyday Scripts
+
+<details>
+<summary>_GET_MY_SEX -- Gets the value of the player's gender.</summary>
+
+This example will call a script (known as **ev_the_boy** or **ev_the_girl**) depending on the player's gender:
+
+**0** - _Male_<br>
+**1** - _Female_<br>
+
+```unity
+_GET_MY_SEX SCWK_ANSWER
+_IFVAL_CALL SCWK_ANSWER EQ 0 ev_the_boy
+_IFVAL_CALL SCWK_ANSWER EQ 1 ev_the_girl
+```
+</details>
+
+<details>
 <summary>_IFVAL_JUMP -- Jumps to a script depending on the value of something.</summary>
 
 For example, this checks the player's party if they have a Regirock, and then jumps to a script if it doesn't.
@@ -26,6 +54,23 @@ _TEMOTI_POKE_CHK SCWK_ANSWER 377
 _IFVAL_JUMP SCWK_ANSWER EQ 0 ev_d20r0106_legend_unseal_ng
 ```
 </details>
+
+<details>
+<summary>_PLAYER_POS_GET -- Jumps to a script depending on the player's position on the current map.</summary>
+
+For example, this checks where the player is, then executes a command for the Rival to move to, depending on that value.
+
+```unity
+_PLAYER_POS_GET SCWK_TEMP0 SCWK_TEMP1
+_IFVAL_JUMP SCWK_TEMP1 EQ 723 pos_c02_rival_z1
+_IFVAL_JUMP SCWK_TEMP1 EQ 724 pos_c02_rival_z2
+_IFVAL_JUMP SCWK_TEMP1 EQ 725 pos_c02_rival_z3
+_IFVAL_JUMP SCWK_TEMP1 EQ 726 pos_c02_rival_z4
+_IFVAL_JUMP SCWK_TEMP1 EQ 727 pos_c02_rival_z5
+```
+</details>
+
+
 
 ## Constant Flags
 <details>
@@ -43,25 +88,25 @@ _SYS_FLAG_SHOES_GET
 The number presented will determine the app the player is given.
 
 **0** - _Digital Watch_<br>
-*1* - _Calculator_<br>
-*2* - _Memo Pad_<br>
-*3* - _Pedometer_<br>
-*4* - _Pokemon List_<br>
-*5* - __<br>
-*6* - __<br>
-*7* - __<br>
-*8* - __<br>
-*9* - __<br>
-*10* - __<br>
-*11* - __<br>
-*12* - __<br>
-*13* - __<br>
-*14* - __<br>
-*15* - __<br>
-*16* - __<br>
-*17* - __<br>
-*18* - __<br>
-*19* - _Hidden Moves_<br>
+**1** - _Calculator_<br>
+**2** - _Memo Pad_<br>
+**3** - _Pedometer_<br>
+**4** - _Pokemon List_<br>
+**5** - __<br>
+**6** - __<br>
+**7** - __<br>
+**8** - __<br>
+**9** - __<br>
+**10** - __<br>
+**11** - __<br>
+**12** - __<br>
+**13** - __<br>
+**14** - __<br>
+**15** - __<br>
+**16** - __<br>
+**17** - __<br>
+**18** - __<br>
+**19** - _Hidden Moves_<br>
 
 ```unity
 _POKETCH_ADD 1
@@ -93,6 +138,16 @@ _SP_WILD_BTL_SET 492 56 0 1 0
 _EASY_OBJ_MSG dp_scenario1%24-msg_t01r0202_game_01
 ```
 </details>
+
+<details>
+<summary>_TALK_OBJ_START -- Starts an event where the object turns to face the player.</summary>
+
+```unity
+_TALK_OBJ_START
+```
+</details>
+
+
 
 ## Pokemon & Items
 
