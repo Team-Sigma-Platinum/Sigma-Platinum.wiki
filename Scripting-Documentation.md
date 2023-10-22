@@ -147,7 +147,100 @@ _TALK_OBJ_START
 ```
 </details>
 
+## Movement
 
+<details>
+<summary>AC_DIR_U -- Turns an object upwards over an amount of frames.</summary>
+
+**No.** - _Frames_<br>
+
+```unity
+AC_DIR_U 43
+```
+</details>
+
+<details>
+<summary>AC_DIR_D -- Turns an object downwards over an amount of frames.</summary>
+
+**No.** - _Frames_<br>
+
+```unity
+AC_DIR_D 43
+```
+</details>
+
+<details>
+<summary>AC_DIR_L -- Turns an object leftwards over an amount of frames.</summary>
+
+**No.** - _Frames_<br>
+
+```unity
+AC_DIR_L 43
+```
+</details>
+
+<details>
+<summary>AC_DIR_R -- Turns an object rightwards over an amount of frames.</summary>
+
+**No.** - _Frames_<br>
+
+```unity
+AC_DIR_R 43
+```
+</details>
+
+<details>
+<summary>AC_UP -- Moves an object a certain amount of tiles upwards over an amount of frames.</summary>
+
+**No. 1** - _Tiles to move_<br>
+**No. 2** - _Frames_<br>
+
+```unity
+AC_UP 2 8
+```
+</details>
+
+<details>
+<summary>AC_DOWN -- Moves an object a certain amount of tiles downwards over an amount of frames.</summary>
+
+**No. 1** - _Tiles to move_<br>
+**No. 2** - _Frames_<br>
+
+```unity
+AC_DOWN 2 8
+```
+</details>
+
+<details>
+<summary>AC_LEFT -- Moves an object a certain amount of tiles leftwards over an amount of frames.</summary>
+
+**No. 1** - _Tiles to move_<br>
+**No. 2** - _Frames_<br>
+
+```unity
+AC_LEFT 2 8
+```
+</details>
+
+<details>
+<summary>AC_RIGHT -- Moves an object a certain amount of tiles rightwards over an amount of frames.</summary>
+
+**No. 1** - _Tiles to move_<br>
+**No. 2** - _Frames_<br>
+
+```unity
+AC_RIGHT 2 8
+```
+</details>
+
+<details>
+<summary>ACMD_END -- Ends a movement script.</summary>
+
+```unity
+AC_RIGHT 2 8
+ACMD_END
+```
+</details>
 
 ## Pokemon & Items
 
