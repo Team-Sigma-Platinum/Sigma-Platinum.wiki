@@ -72,7 +72,16 @@ _IFVAL_JUMP SCWK_TEMP1 EQ 727 pos_c02_rival_z5
 
 
 
-## Constant Flags
+## Flag-related Scripts
+<details>
+<summary>_FLAG_SET -- Sets a flag as complete.</summary>
+
+```unity
+_FLAG_SET FE_C02R0401_START
+```
+
+</details>
+
 <details>
 <summary>_SYS_FLAG_SHOES_SET -- Permanently gives the player their Running Shoes.</summary>
 
@@ -115,6 +124,43 @@ _POKETCH_ADD 1
 _POKETCH_ADD 
 </details>
 
+## Animations
+<details>
+<summary>_SET_FORCE_BLINK -- Forces an object to close its eyes.</summary>
+
+**0** - _Eyes Open_<br>
+**1** - _Eyes Closed_<br>
+
+```unity
+_SET_FORCE_BLINK HERO 1
+```
+</details>
+
+<details>
+<summary>_BLACK_IN -- Makes the screen fade from black to normal.</summary>
+
+```unity
+_BLACK_OUT SCR_WIPE_DIV 3
+```
+</details>
+
+<details>
+<summary>_BLACK_OUT -- Makes the screen fade to black.</summary>
+
+```unity
+_BLACK_OUT SCR_WIPE_DIV 3
+```
+</details>
+
+<details>
+<summary>_FADE_WAIT -- Holds on a fade transition.</summary>
+
+```unity
+_BLACK_OUT SCR_WIPE_DIV 3
+_FADE_WAIT
+```
+</details>
+
 ## Battles
 <details>
 <summary>_SP_WILD_BTL_SET -- Initiates a Wild Battle.</summary>
@@ -127,6 +173,16 @@ _POKETCH_ADD
 
 ```unity
 _SP_WILD_BTL_SET 492 56 0 1 0
+```
+</details>
+
+<details>
+<summary>_TRAINER_BTL_SET -- Initiates a Trainer Battle.</summary>
+
+The **NameLabel** of a Trainer can be found in _masterdatas,_ in _TrainerTable.json_
+
+```unity
+_TRAINER_BTL_SET GINGALEADER1_01 0
 ```
 </details>
 
@@ -267,6 +323,20 @@ _PLAYER_NAME 0
 _POKEMON_NAME_EXTRA 1 133 0 0
 ```
 </details>
+
+<details>
+<summary>_ADD_MOVE_POKE -- Sets a Roaming Pokemon out into the wild.</summary>
+
+The following values themselves are hardcoded, and must be edited with exefs modding.<br>
+
+**0** - _Mesprit_<br>
+**1** - _Cresselia_<br>
+
+```unity
+_ADD_MOVE_POKE 1
+```
+</details>
+
 <details>
 <summary>_ADD_TAMAGO -- Gives the player an Egg.</summary>
 
@@ -307,6 +377,14 @@ _TEMOTI_POKE_CHK SCWK_ANSWER 442
 
 ## Sound
 <details>
+<summary>_BGM_PLAY -- Plays a song indefinitely until _BGM_NOW_MAP_PLAY is initiated.</summary>
+
+```unity
+_BGM_PLAY EV008
+```
+</details>
+
+<details>
 <summary>_BGM_NOW_MAP_PLAY -- Plays the background music associated with the current map.</summary>
 
 ```unity
@@ -335,6 +413,20 @@ _VOICE_PLAY 485 0 0
 ```
 </details>
 
+## Warps
+<details>
+<summary>_SET_FORCE_BLINK -- Warps to a map without fading to black.</summary>
+
+**No. 1** - _Map ID_<br>
+**No. 2** - _Warp ID_<br>
+**No. 3** - _[OPTIONAL] X Coordinate_<br>
+**No. 4** - _[OPTIONAL] Z Coordinate_<br>
+**No. 5** - _[OPTIONAL] Y Coordinate_<br>
+
+```unity
+_MAP_CHANGE_NONE_FADE D30 2
+```
+</details>
 
 ## Other
 <details>
