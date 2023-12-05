@@ -310,6 +310,15 @@ ACMD_END
 _ADD_ITEM 233 5
 ```
 </details>
+
+<details>
+<summary>_PC_KAIFUKU -- Heals every Pokemon in the player's party.</summary>
+
+```unity
+_PC_KAIFUKU
+```
+
+</details>
 <details>
 <summary>_POKEMON_NAME_EXTRA -- Gives the player a Pokemon.</summary>
 
