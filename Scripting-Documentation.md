@@ -126,6 +126,31 @@ _POKETCH_ADD
 
 ## Animations
 <details>
+<summary>AC_ANIME_DURATION -- Changes the length of an animation.</summary>
+
+**No.** - _Length of the following animation in seconds_<br>
+
+```unity
+AC_ANIME_DURATION 0.11
+AC_INDEX_ANIME 3 1
+ACMD_END
+```
+</details>
+
+<details>
+<summary>AC_INDEX_ANIME -- Forces an object to animate.</summary>
+
+**No. 1** - _Animation ID of choice_<br>
+**No. 2** - _Unknown, always set at 1_<br>
+
+```unity
+AC_ANIME_DURATION 0.11
+AC_INDEX_ANIME 3 1
+ACMD_END
+```
+</details>
+
+<details>
 <summary>_SET_FORCE_BLINK -- Forces an object to close its eyes.</summary>
 
 **0** - _Eyes Open_<br>
