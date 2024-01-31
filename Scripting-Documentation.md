@@ -138,10 +138,51 @@ ACMD_END
 </details>
 
 <details>
+<summary>AC_FACE_INDEX -- Changes the facial animation of a character.</summary>
+
+**0** - _Default_<br>
+**1** - _Happy_<br>
+**2** - _Angry_<br>
+**3** - _Sad_<br>
+**4** - _Relieved_<br>
+**5** - _Shocked_<br>
+
+```unity
+AC_FACE_INDEX 1
+AC_WAIT 20
+AC_FACE_INDEX 0
+ACMD_END
+```
+</details>
+
+<details>
 <summary>AC_INDEX_ANIME -- Forces an object to animate.</summary>
 
 **No. 1** - _Animation ID of choice_<br>
 **No. 2** - _Unknown, always set at 1_<br>
+
+```unity
+AC_ANIME_DURATION 0.11
+AC_INDEX_ANIME 3 1
+ACMD_END
+```
+</details>
+
+<details>
+<summary>AC_WAIT -- Lingers on an animation for a certain amount of frames.</summary>
+
+**No.** - _Frames_<br>
+
+```unity
+AC_FACE_INDEX 1
+AC_WAIT 20
+AC_FACE_INDEX 0
+ACMD_END
+```
+</details>
+
+<details>
+<summary>ACMD_END -- Ends a series of animations.</summary>
 
 ```unity
 AC_ANIME_DURATION 0.11
