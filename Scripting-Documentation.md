@@ -388,10 +388,10 @@ _PC_KAIFUKU
 <details>
 <summary>_POKEMON_NAME_EXTRA -- Gives the player a Pokemon.</summary>
 
-**No. 1** - _???_<br>
+**No. 1** - _Level_<br>
 **No. 2** - _Dex. No_<br>
-**No. 3** - _Level??_<br>
-**No. 4** - _Item??_<br>
+**No. 3** - _??_<br>
+**No. 4** - _??_<br>
 
 ```unity
 _PLAYER_NAME 0
